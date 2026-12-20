@@ -1,0 +1,13 @@
+# sawyeringram local ignores (0ddae2)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.mypy_cache/
+.ruff_cache/
+*.log

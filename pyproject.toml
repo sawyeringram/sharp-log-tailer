@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sharp-log-tailer"
+version = "0.6.5"
+description = "Lightweight Python CLI utility (0ddae2) for log tailer with clean stdout formatting."
+authors = [{ name = "sawyeringram" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+log-tailer = "log_tailer.cli:main"
